@@ -1,3 +1,4 @@
+### LAB 3.1
 
 sudo apt update 
 
@@ -32,5 +33,29 @@ option routers 192.168.3.1;
 }
 
 sudo systemctl start isc-dhcp-server   Should be Active
+
+**Troubleshooting** 
+
+Skiff was connected to internet not router
+
+Ensure interfaces are configure with proper subnet
+
+IP Helper configuration was set to wrong interface
+
+Permanent Configuration for DHCP
+
+Fix Time Discrepancy
+
+**Commands Used in troubleshooting:**
+
+Router> enable 
+
+Router# configure terminal
+
+Router(config)# interface FastEthernet 0/X
+
+Router(config-if)# ip helper-address 10.1.1.50  ! IP of the DHCP server
+
+Router(config-if)# exit
 
 
