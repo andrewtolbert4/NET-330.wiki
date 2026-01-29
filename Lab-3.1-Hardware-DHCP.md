@@ -58,4 +58,8 @@ Router(config-if)# ip helper-address 10.1.1.50  ! IP of the DHCP server
 
 Router(config-if)# exit
 
+Edit /etc/NetworkManager/NetworkManager.conf and set managed=true.
+
+sudo systemctl restart NetworkManager
+
 
