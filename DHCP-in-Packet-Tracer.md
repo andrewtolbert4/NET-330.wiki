@@ -24,6 +24,6 @@ Entering the interface : interface Vlan<>
 
 Setting IP that will help : ip helper-address <DHCP-IP>
 
-**Issues*
+**Issues**
 
 To tell you the truth I had no major issues with this lab besides needing to look into ip helper-address a bit as I had never used it.
