@@ -4,11 +4,11 @@
 
 Creating and Address Pool name "test" for the PUBLIC IP ADDRESSES
 
-ip nat pool test ip ip netmask subnet
+ip nat pool test (ip) (ip) netmask (subnet)
 
 Create an Access-List that defines which internal IPs can use the PUBLIC IP ADDRESS pool test.
 
-access-list 1 permit R1 NET-ID IP Reverse Serial SUBNET
+access-list 1 permit (R1 NET-ID IP) (Reverse Serial SUBNET)
 
 Assign pool and access rule to interface with nat statement.
 
